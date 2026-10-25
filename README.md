@@ -198,7 +198,7 @@ rulers -r 30deg
 - Rotate `1 radian` clockwise
 
 ```text
-rulers -r 30
+rulers -r 1rad
 ```
 
 - Reset value to default (`no rotation`)
